@@ -1,0 +1,27 @@
+/* Reset mínimo */
+* {
+  box-sizing: border-box;
+}
+html,
+body,
+#root {
+  height: 100%;
+}
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, Segoe UI, Roboto, Ubuntu, Cantarell,
+    "Helvetica Neue", Arial;
+}
+
+/* Asegura ancho completo del root */
+#root {
+  width: 100%;
+  max-width: none !important;
+  margin: 0 !important;
+  padding: 0 !important;
+}
+
+/* (opcional) helpers */
+a:hover {
+  text-decoration: underline;
+}
